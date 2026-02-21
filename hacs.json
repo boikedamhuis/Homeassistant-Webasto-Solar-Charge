@@ -1,0 +1,8 @@
+{
+  "name": "Webasto Solar Charge",
+  "content_in_root": false,
+  "domains": [
+    "webasto_solar_charge"
+  ],
+  "homeassistant": "2024.6.0"
+}
